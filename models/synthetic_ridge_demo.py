@@ -1,5 +1,7 @@
 """Train a clearly synthetic-only ridge-regression demonstration."""
 
+import utils.transport
+import utils.session
 import argparse
 import json
 from pathlib import Path
